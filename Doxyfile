@@ -1,0 +1,58 @@
+# Configuración de Doxygen para LAB2
+
+# Nombre del proyecto
+PROJECT_NAME = "Laboratorio 2 - Serialización de Alumnos"
+PROJECT_NUMBER = 1.0
+
+# Ruta de entrada (donde están los archivos .c y .h)
+INPUT = src/ inc/
+
+# Archivos a procesar
+FILE_PATTERNS = *.c *.h
+
+# Ruta de salida de la documentación
+OUTPUT_DIRECTORY = build/doc
+
+# Generar documentación en HTML
+GENERATE_HTML = YES
+HTML_OUTPUT = html
+
+# Generar documentación en LaTeX/PDF
+GENERATE_LATEX = NO
+
+# Mostrar ficheros privados
+EXTRACT_PRIVATE = YES
+EXTRACT_STATIC = YES
+
+# Documentación Doxygen
+GENERATE_DOCSET = NO
+
+# Imagen del proyecto (opcional)
+# PROJECT_LOGO = 
+
+# Lenguaje
+OUTPUT_LANGUAGE = Spanish
+
+# Usar índices mejorados
+USE_MDFILE_AS_MAINPAGE = 
+
+# Configuración de búsqueda
+SEARCHENGINE = YES
+
+# Mostrar en árbol
+GENERATE_TREEVIEW = YES
+
+# Verbosidad
+QUIET = NO
+WARNINGS = YES
+WARN_NO_PARAMDOC = YES
+
+# Configuración de gráficos (opcional)
+HAVE_DOT = NO
+
+# Incluir fuente en la documentación
+SOURCE_BROWSER = YES
+INLINE_SOURCES = NO
+
+# Corregir rutas relativas
+FULL_PATH_NAMES = NO
