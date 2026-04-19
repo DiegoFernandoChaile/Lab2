@@ -1,10 +1,16 @@
+/**
+ * @file main.c
+ * @brief Programa de prueba para serializar un alumno
+ */
+
+
 #include <stdio.h>
 #include "alumno.h"
 
 int main(void) {
     alumno_t alumno = {"DiegoFernando", "Chaile", 43751545};
 
-    char buffer[200];
+    char buffer[TAM_BUFFER];
 
     int len = Serializar(&alumno, buffer, sizeof(buffer));
 

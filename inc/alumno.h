@@ -4,11 +4,23 @@
 #include <stddef.h>
 
 /**
+ * @brief Tamaño máximo para el nombre/apellido del alumno
+ */
+
+#define MAX_NOMBRE 40
+#define MAX_APELLIDO 40
+
+/**
+ * @brief Tamaño del buffer para almacenar el JSON generado.
+ */
+#define TAM_BUFFER 200
+
+/**
  * @brief Estructura que representa un alumno
  */
 typedef struct alumno_s {
-    char nombre[40];
-    char apellido[40];
+    char nombre[MAX_NOMBRE];
+    char apellido[MAX_APELLIDO];
     int documento;
 } alumno_t;
 
