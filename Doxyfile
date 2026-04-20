@@ -1,7 +1,7 @@
 # Configuración de Doxygen para LAB2
 
 # Nombre del proyecto
-PROJECT_NAME = "Laboratorio 2 - Serialización de Alumnos"
+PROJECT_NAME = "Laboratorio 3"
 PROJECT_NUMBER = 1.0
 
 # Ruta de entrada (donde están los archivos .c y .h)
